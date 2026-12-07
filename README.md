@@ -6,10 +6,10 @@ Esta é a versão final da **Fase 1: protótipo dos repulsores de mão e de pé*
 
 ## Como testar
 
-1. Instale o **Minecraft 1.20.1 com Forge 47.4.28** (Java 17).
-2. Baixe o `tonydeferro-0.13.0.jar` na página de **Releases** deste repositório e coloque na pasta `mods`, junto com:
-   - **GeckoLib 4.4.9** para Forge 1.20.1;
-   - **playerAnimator 1.0.2-rc1+1.20** para Forge (KosmX).
+1. Instale o **Minecraft 1.20.1 com Forge 47.4.28** (Java 17): [instalador do Forge 1.20.1-47.4.28](https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar) ("Install client").
+2. Baixe o `tonydeferro-0.13.0.jar` na página de **Releases** deste repositório e coloque na pasta `mods`, junto com as dependências:
+   - **GeckoLib 4.4.9** para Forge 1.20.1: [Modrinth](https://modrinth.com/mod/geckolib/versions?g=1.20.1&l=forge);
+   - **playerAnimator 1.0.2-rc1+1.20** para Forge (KosmX): [Modrinth](https://modrinth.com/mod/playeranimator/versions?g=1.20.1&l=forge).
 3. Crie um mundo com comandos liberados e use `/tonydeferro dev kit` para ganhar a mesa, os equipamentos e todas as peças.
 4. Ponha a **Mesa de engenharia** no chão e os equipamentos em volta. Monte uma manopla ou uma bota peça por peça: clique numa parte da mesa para abrir a **visão de perto**; as ferramentas ficam nas teclas 1 a 0, M, F e C.
 5. Teste na bancada pelo **Painel de testes** (ligue o cabo com a tecla C no conector de controle da placa).
