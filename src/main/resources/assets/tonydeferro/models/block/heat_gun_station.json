@@ -1,0 +1,283 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "corpo": "tonydeferro:block/heat_gun",
+    "bocal": "tonydeferro:block/heat_gun_nozzle",
+    "caixa": "tonydeferro:block/equipment_case",
+    "particle": "tonydeferro:block/heat_gun"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        2,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#caixa",
+          "uv": [
+            4,
+            14,
+            12,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#caixa",
+          "uv": [
+            4,
+            14,
+            12,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#caixa",
+          "uv": [
+            4,
+            14,
+            12,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#caixa",
+          "uv": [
+            4,
+            14,
+            12,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#caixa",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#caixa",
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        2,
+        7
+      ],
+      "to": [
+        10,
+        6,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            10,
+            10,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            10,
+            10,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#corpo",
+          "uv": [
+            7,
+            10,
+            10,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#corpo",
+          "uv": [
+            7,
+            10,
+            10,
+            14
+          ]
+        },
+        "up": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            7,
+            10,
+            10
+          ]
+        },
+        "down": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            7,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        4,
+        3
+      ],
+      "to": [
+        10,
+        8,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            8,
+            10,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            8,
+            10,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#corpo",
+          "uv": [
+            3,
+            8,
+            13,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#corpo",
+          "uv": [
+            3,
+            8,
+            13,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            3,
+            10,
+            13
+          ]
+        },
+        "down": {
+          "texture": "#corpo",
+          "uv": [
+            6,
+            3,
+            10,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        5,
+        1
+      ],
+      "to": [
+        9,
+        7,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bocal",
+          "uv": [
+            7,
+            9,
+            9,
+            11
+          ]
+        },
+        "south": {
+          "texture": "#bocal",
+          "uv": [
+            7,
+            9,
+            9,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#bocal",
+          "uv": [
+            1,
+            9,
+            3,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#bocal",
+          "uv": [
+            1,
+            9,
+            3,
+            11
+          ]
+        },
+        "up": {
+          "texture": "#bocal",
+          "uv": [
+            7,
+            1,
+            9,
+            3
+          ]
+        },
+        "down": {
+          "texture": "#bocal",
+          "uv": [
+            7,
+            1,
+            9,
+            3
+          ]
+        }
+      }
+    }
+  ]
+}

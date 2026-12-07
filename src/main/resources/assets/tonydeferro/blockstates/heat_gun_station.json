@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tonydeferro:block/heat_gun_station"
+    },
+    "facing=east": {
+      "model": "tonydeferro:block/heat_gun_station",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tonydeferro:block/heat_gun_station",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tonydeferro:block/heat_gun_station",
+      "y": 270
+    }
+  }
+}

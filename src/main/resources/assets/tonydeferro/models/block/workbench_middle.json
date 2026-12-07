@@ -1,0 +1,147 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "tampo": "tonydeferro:block/workbench_top",
+    "lateral": "tonydeferro:block/workbench_side",
+    "perna": "tonydeferro:block/workbench_leg",
+    "particle": "tonydeferro:block/workbench_side"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        12,
+        0
+      ],
+      "to": [
+        16,
+        15,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lateral",
+          "uv": [
+            0,
+            1,
+            16,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#lateral",
+          "uv": [
+            0,
+            1,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#lateral",
+          "uv": [
+            0,
+            1,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#lateral",
+          "uv": [
+            0,
+            1,
+            16,
+            4
+          ]
+        },
+        "up": {
+          "texture": "#tampo",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        3,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            12,
+            16,
+            13
+          ]
+        },
+        "south": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            12,
+            16,
+            13
+          ]
+        },
+        "east": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            12,
+            16,
+            13
+          ]
+        },
+        "west": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            12,
+            16,
+            13
+          ]
+        },
+        "up": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#perna",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

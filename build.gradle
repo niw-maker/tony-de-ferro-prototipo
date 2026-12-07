@@ -1,0 +1,58 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+version = mod_version
+group = mod_group_id
+base { archivesName = 'tonydeferro' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    runs {
+        configureEach {
+            workingDirectory project.file(name == 'server' ? 'run-server' : 'run')
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', layout.buildDirectory.file('createSrgToMcp/output.srg').get().asFile.absolutePath
+            mods { tonydeferro { source sourceSets.main } }
+        }
+        // -Pmundo="Nome" abre o jogo direto nesse mundo de teste.
+        client {
+            if (project.hasProperty('mundo')) args '--quickPlaySingleplayer', project.property('mundo')
+            // -Pservidor=localhost entra direto num servidor (usado nos testes visuais automáticos).
+            if (project.hasProperty('servidor')) args '--quickPlayMultiplayer', project.property('servidor'), '--width', '1600', '--height', '900'
+            // -Preel liga a filmagem automática do voo (FlightReel), para conferir o visual quadro a quadro.
+            if (project.hasProperty('reel')) property 'tonydeferro.reel', 'true'
+        }
+        server { args '--nogui' }
+    }
+}
+repositories {
+    mavenCentral()
+    // GeckoLib: modelos e animações com ossos feitos no Blockbench (bancada, ferramentas e peças animadas).
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroup 'software.bernie.geckolib' }
+    }
+    // playerAnimator (KosmX): a pose do traje no voo e ao disparar.
+    maven {
+        name = "KosmX's maven"
+        url = 'https://maven.kosmx.dev/'
+    }
+}
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
+    implementation fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:${player_anim_version}")
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+}
+test { useJUnitPlatform() }
+tasks.named('processResources', ProcessResources).configure {
+    def values = [minecraft_version_range: minecraft_version_range, forge_version_range: forge_version_range,
+        loader_version_range: loader_version_range, mod_id: mod_id, mod_name: mod_name,
+        mod_license: mod_license, mod_version: mod_version, mod_authors: mod_authors,
+        mod_description: mod_description, geckolib_version: geckolib_version, player_anim_version: player_anim_version]
+    inputs.properties values
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) { expand values }
+}
+tasks.named('jar', Jar).configure { finalizedBy 'reobfJar' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -1,0 +1,78 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "frente": "tonydeferro:block/power_supply_front",
+    "lado": "tonydeferro:block/power_supply_side",
+    "particle": "tonydeferro:block/power_supply_side"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        3
+      ],
+      "to": [
+        14,
+        8,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frente",
+          "uv": [
+            2,
+            8,
+            14,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#lado",
+          "uv": [
+            2,
+            8,
+            14,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#lado",
+          "uv": [
+            3,
+            8,
+            13,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#lado",
+          "uv": [
+            3,
+            8,
+            13,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#lado",
+          "uv": [
+            2,
+            3,
+            14,
+            13
+          ]
+        },
+        "down": {
+          "texture": "#lado",
+          "uv": [
+            2,
+            3,
+            14,
+            13
+          ]
+        }
+      }
+    }
+  ]
+}

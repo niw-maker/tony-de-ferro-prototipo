@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tonydeferro:workbench",
+    "tonydeferro:soldering_station",
+    "tonydeferro:heat_gun_station",
+    "tonydeferro:bench_power_supply",
+    "tonydeferro:test_console"
+  ]
+}

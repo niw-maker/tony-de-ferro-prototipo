@@ -1,0 +1,232 @@
+{
+  "variants": {
+    "col=0,facing=north,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true
+    },
+    "col=0,facing=east,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=0,facing=south,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=0,facing=west,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=0,facing=north,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=0,facing=east,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true
+    },
+    "col=0,facing=south,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=0,facing=west,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=0,facing=north,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=0,facing=east,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true
+    },
+    "col=0,facing=south,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=0,facing=west,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=1,facing=north,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true
+    },
+    "col=1,facing=east,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=1,facing=south,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=1,facing=west,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=1,facing=north,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true
+    },
+    "col=1,facing=east,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=1,facing=south,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=1,facing=west,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=1,facing=north,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=1,facing=east,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=1,facing=south,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true
+    },
+    "col=1,facing=west,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=2,facing=north,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true
+    },
+    "col=2,facing=east,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=2,facing=south,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=2,facing=west,row=0": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=2,facing=north,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true
+    },
+    "col=2,facing=east,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=2,facing=south,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=2,facing=west,row=1": {
+      "model": "tonydeferro:block/workbench_middle",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=2,facing=north,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=2,facing=east,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=2,facing=south,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true
+    },
+    "col=2,facing=west,row=2": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=3,facing=north,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=3,facing=east,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=3,facing=south,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=3,facing=west,row=0": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true
+    },
+    "col=3,facing=north,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 90
+    },
+    "col=3,facing=east,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=3,facing=south,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=3,facing=west,row=1": {
+      "model": "tonydeferro:block/workbench_edge",
+      "uvlock": true
+    },
+    "col=3,facing=north,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 180
+    },
+    "col=3,facing=east,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 270
+    },
+    "col=3,facing=south,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true
+    },
+    "col=3,facing=west,row=2": {
+      "model": "tonydeferro:block/workbench_corner",
+      "uvlock": true,
+      "y": 90
+    }
+  }
+}

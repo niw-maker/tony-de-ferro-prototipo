@@ -1,0 +1,283 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "caixa": "tonydeferro:block/equipment_case",
+    "frente": "tonydeferro:block/soldering_station_front",
+    "ferro": "tonydeferro:block/soldering_iron",
+    "particle": "tonydeferro:block/equipment_case"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        6,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frente",
+          "uv": [
+            3,
+            10,
+            13,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#caixa",
+          "uv": [
+            3,
+            10,
+            13,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#caixa",
+          "uv": [
+            3,
+            10,
+            12,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#caixa",
+          "uv": [
+            3,
+            10,
+            12,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#caixa",
+          "uv": [
+            3,
+            3,
+            13,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#caixa",
+          "uv": [
+            3,
+            3,
+            13,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        6,
+        8
+      ],
+      "to": [
+        12,
+        7,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ferro",
+          "uv": [
+            10,
+            9,
+            12,
+            10
+          ]
+        },
+        "south": {
+          "texture": "#ferro",
+          "uv": [
+            10,
+            9,
+            12,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#ferro",
+          "uv": [
+            8,
+            9,
+            11,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#ferro",
+          "uv": [
+            8,
+            9,
+            11,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#ferro",
+          "uv": [
+            10,
+            8,
+            12,
+            11
+          ]
+        },
+        "down": {
+          "texture": "#ferro",
+          "uv": [
+            10,
+            8,
+            12,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        7,
+        9
+      ],
+      "to": [
+        11.5,
+        11,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ferro",
+          "uv": [
+            10.5,
+            5,
+            11.5,
+            9
+          ]
+        },
+        "south": {
+          "texture": "#ferro",
+          "uv": [
+            10.5,
+            5,
+            11.5,
+            9
+          ]
+        },
+        "east": {
+          "texture": "#ferro",
+          "uv": [
+            9,
+            5,
+            10,
+            9
+          ]
+        },
+        "west": {
+          "texture": "#ferro",
+          "uv": [
+            9,
+            5,
+            10,
+            9
+          ]
+        },
+        "up": {
+          "texture": "#ferro",
+          "uv": [
+            10.5,
+            9,
+            11.5,
+            10
+          ]
+        },
+        "down": {
+          "texture": "#ferro",
+          "uv": [
+            10.5,
+            9,
+            11.5,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        6,
+        9
+      ],
+      "to": [
+        8,
+        7,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ferro",
+          "uv": [
+            4,
+            9,
+            8,
+            10
+          ]
+        },
+        "south": {
+          "texture": "#ferro",
+          "uv": [
+            4,
+            9,
+            8,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#ferro",
+          "uv": [
+            9,
+            9,
+            11,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#ferro",
+          "uv": [
+            9,
+            9,
+            11,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#ferro",
+          "uv": [
+            4,
+            9,
+            8,
+            11
+          ]
+        },
+        "down": {
+          "texture": "#ferro",
+          "uv": [
+            4,
+            9,
+            8,
+            11
+          ]
+        }
+      }
+    }
+  ]
+}

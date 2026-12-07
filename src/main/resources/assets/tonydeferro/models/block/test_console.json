@@ -1,0 +1,147 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "frente": "tonydeferro:block/test_console_front",
+    "lado": "tonydeferro:block/power_supply_side",
+    "caixa": "tonydeferro:block/equipment_case",
+    "particle": "tonydeferro:block/power_supply_side"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        6,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#caixa",
+          "uv": [
+            2,
+            10,
+            14,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#caixa",
+          "uv": [
+            2,
+            10,
+            14,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#caixa",
+          "uv": [
+            2,
+            10,
+            14,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#caixa",
+          "uv": [
+            2,
+            10,
+            14,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#caixa",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#caixa",
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        6,
+        4
+      ],
+      "to": [
+        13,
+        10,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frente",
+          "uv": [
+            3,
+            6,
+            13,
+            10
+          ]
+        },
+        "south": {
+          "texture": "#lado",
+          "uv": [
+            3,
+            6,
+            13,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#lado",
+          "uv": [
+            4,
+            6,
+            12,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#lado",
+          "uv": [
+            4,
+            6,
+            12,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#lado",
+          "uv": [
+            3,
+            4,
+            13,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#lado",
+          "uv": [
+            3,
+            4,
+            13,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+run-server/
+logs/
+.idea/
+*.iml
+run-gametest/
+Captura de tela*.png

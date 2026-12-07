@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tonydeferro:block/bench_power_supply"
+    },
+    "facing=east": {
+      "model": "tonydeferro:block/bench_power_supply",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tonydeferro:block/bench_power_supply",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tonydeferro:block/bench_power_supply",
+      "y": 270
+    }
+  }
+}

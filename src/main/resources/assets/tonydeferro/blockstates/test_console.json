@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tonydeferro:block/test_console"
+    },
+    "facing=east": {
+      "model": "tonydeferro:block/test_console",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tonydeferro:block/test_console",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tonydeferro:block/test_console",
+      "y": 270
+    }
+  }
+}
